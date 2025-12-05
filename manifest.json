@@ -1,0 +1,23 @@
+{
+  "options_page": "options.html",
+  "manifest_version": 3,
+  "name": "Ase – Nettoie le web comme toi tu le sens",
+  "version": "1.0",
+  "description": "Clique sur ce qui t'énerve → ça disparaît pour toujours.",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "permissions": ["storage", "activeTab", "scripting"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_end"
+    }
+  ]
+}

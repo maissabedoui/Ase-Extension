@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <meta charset="utf-8">
+</head>
+<body class="bg-gray-900 text-white w-80 p-4">
+  <h1 class="text-xl font-bold text-green-400 mb-2">🧹 Ase</h1>
+  <p class="text-sm text-gray-300 mb-4">Nettoie le web à ta sauce</p>
+  
+  <button id="toggleBtn" class="w-full bg-green-600 hover:bg-green-500 text-white py-2 px-4 rounded font-semibold mb-4">
+    Activer le mode nettoyage
+  </button>
+  
+  <div id="status" class="text-xs text-gray-400 mb-2">Sur <span id="siteName"></span></div>
+  <div id="counter" class="text-xs font-mono text-green-400">0 éléments virés</div>
+  
+  <hr class="my-4 border-gray-700">
+  <a href="#" id="openOptions" class="text-green-400 text-xs underline block text-center">Gérer mes nettoyages →</a>
+  
+  <script src="popup.js"></script>
+</body>
+</html>

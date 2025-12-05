@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>PurePage – Gestion des nettoyages</title>
+  >
+  <style>
+    body { font-family: system-ui, sans-serif; padding: 20px; background: #f9fafb; max-width: 800px; margin: 0 auto; }
+    h1 { color: #4f46e5; text-align: center; }
+    .site { background: white; padding: 16px; margin: 12px 0; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+    .btn { padding: 8px 16px; background: #dc2626; color: white; border: none; border-radius: 8px; cursor: pointer; }
+    .btn:hover { background: #b91c1c; }
+    .count { background: #e0e7ff; color: #4338ca; padding: 4px 10px; border-radius: 999px; font-size: 0.8rem; }
+  </style>
+</head>
+<body>
+  <h1>PurePage – Gestion complète</h1>
+  <p class="text-center text-gray-600 mb-8">Tous les sites que vous avez nettoyés</p>
+
+  <div id="list"></div>
+
+  <div class="text-center mt-8">
+    <button id="clearAll" class="btn">Tout supprimer définitivement</button>
+  </div>
+
+  <script src="options.js"></script>
+</body>
+</html>
